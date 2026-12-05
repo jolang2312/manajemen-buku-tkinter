@@ -1,0 +1,25 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+*.env
+
+# Java compiled outputs
+*.class
+*.jar
+
+# Local databases & archives
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
